@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Info.plist.in: Faro for macOS. Copyright (C) 2026 Gabriel Castiglia. SPDX-License-Identifier: GPL-2.0-only
+     tools/make_app.sh puts the version of Sources/FaroCore/Version.swift in place of @VERSION@. -->
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>io.github.gabriel-castiglia.Faro</string>
+	<key>CFBundleName</key><string>Faro</string>
+	<key>CFBundleDisplayName</key><string>Faro</string>
+	<key>CFBundleExecutable</key><string>Faro</string>
+	<key>CFBundleIconFile</key><string>Faro</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>@VERSION@</string>
+	<key>CFBundleVersion</key><string>@VERSION@</string>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleLocalizations</key><array><string>en</string><string>ja</string><string>es</string></array>
+	<key>LSMinimumSystemVersion</key><string>13.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSHumanReadableCopyright</key><string>© 2026 Gabriel Castiglia. GPL-2.0-only.</string>
+</dict>
+</plist>
